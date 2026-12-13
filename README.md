@@ -1,2 +1,2 @@
-# public
-if your not one of my friends, feel free to get it, but i whould be nice if you just leave. :P
+# publicrepo1
+if your not one of my firends, fuck off, if you still decided to take the files, cant stop you i guess...
